@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dyepot"
+version = "1.0.0"
+description = "Mordant ratio reference, dyebath exhaustion log and plant harvest inventory in one local journal"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+dyepot = "dyepot:main"
+
+[tool.setuptools]
+py-modules = ["dyepot"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
